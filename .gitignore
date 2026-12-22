@@ -1,0 +1,15 @@
+# Dados brutos com endereços: não versionar
+dados/brutos/*
+!dados/brutos/README.md
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+
+# Sistema e Office
+.DS_Store
+Thumbs.db
+~$*
