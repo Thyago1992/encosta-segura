@@ -1,5 +1,5 @@
 # E1 · Compreensão do negócio
 
-**Status:** a fazer
+**Status:** primeira versão
 
-Problema, pergunta principal, hipóteses, grão e indicadores.
+Documento: [`E1_compreensao_negocio.md`](E1_compreensao_negocio.md)

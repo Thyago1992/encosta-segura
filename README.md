@@ -1,10 +1,10 @@
 # Encosta Segura · Defesa Civil do Recife
 
-Análise dos registros de atendimento em áreas de risco do Recife em 2023 e 2024.
+Análise dos registros de atendimento da Defesa Civil do Recife entre 2022 e 2024: 253.762 registros de monitoramento, vistoria, colocação de lonas e outras ações.
 
-> Projeto em fase inicial. A origem dos dados (Defesa Civil do Recife) ainda precisa ser confirmada.
+> Projeto independente de análise de dados, sem vínculo com a Prefeitura do Recife.
 
-## Pergunta principal (proposta)
+## Pergunta principal
 
 Quais bairros e épocas concentram a demanda de risco, e as ações, como a colocação de lonas, acompanham essa demanda?
 
@@ -12,24 +12,38 @@ Quais bairros e épocas concentram a demanda de risco, e as ações, como a colo
 
 | Arquivo | Registros | Linhas repetidas | Grau de risco vazio | Ocorrência vazia |
 |---|---:|---:|---:|---:|
-| 2023.csv | 83.164 | 5.897 | 50,9% | 95,3% |
-| 2024.csv | 80.173 | 5.931 | 60,9% | 97,1% |
-| **Total** | **163.337** | | | |
+| atendimentos-2022.csv | 90.425 | 5.735 | 52,0% | 93,9% |
+| atendimentos-2023.csv | 83.164 | 5.897 | 50,9% | 95,3% |
+| atendimentos-2024.csv | 80.173 | 5.931 | 60,9% | 97,1% |
+| **Total** | **253.762** | | | |
 
-Contagens feitas nos arquivos originais, antes de qualquer limpeza.
+Contagens feitas antes da limpeza. As de 2022 consideram as colunas já realinhadas.
+
+### Fonte
+
+[Registro de Atendimentos da Defesa Civil](https://dados.recife.pe.gov.br/en/dataset/registro-de-atendimentos-da-defesa-civil), Portal de Dados Abertos da Prefeitura do Recife, publicado pela Secretaria Executiva de Defesa Civil sob a licença Open Data Commons Open Database License (ODbL).
+
+| Ano | ID do recurso usado |
+|---|---|
+| 2022 | `71967fab-750b-44a9-8a86-405a99eb576c` |
+| 2023 | `0f276561-43c2-4233-a539-cbfdd1b38d16` |
+| 2024 | `bbd37e34-44f7-4c21-a906-e4a2f560a359` |
+
+O portal lista três recursos para cada um desses anos, sem explicar a diferença entre eles.
 
 ### Pontos de atenção
 
-- Grafias diferentes entre os anos (maiúsculas, acentos).
-- O arquivo de 2024 contém datas de 2023.
-- As linhas repetidas podem ser duplicatas ou atendimentos distintos: avaliar antes de remover.
-- Os CSVs não são versionados, porque trazem nomes de ruas.
+- **2022 desalinhado:** falta o valor de `Regional`, e o endereço ocupa duas colunas. Os campos de `Ano` a `Solicitacao` ficam uma posição à esquerda do cabeçalho.
+- **2022 sem acentos:** as letras acentuadas foram perdidas (`Imveis`, `Maro`).
+- **Datas fora do ano do arquivo:** 38 em 2022 e 6 em 2024, mais 1 data inválida em 2024.
+- **Linhas repetidas:** podem ser duplicatas ou atendimentos distintos. Avaliar antes de remover.
+- **Endereços:** os CSVs não são versionados, porque trazem nomes de ruas.
 
 ## Entregas
 
 | # | Entrega | Pasta | Status |
 |---|---|---|---|
-| E1 | Compreensão do negócio | [`E1/`](E1/) | A fazer |
+| E1 | Compreensão do negócio | [`E1/`](E1/) | Primeira versão |
 | E2 | Exploração e qualidade dos dados | [`E2/`](E2/) | A fazer |
 | E3 | Integração e consultas | [`E3/`](E3/) | A fazer |
 | E4 | Preparação das bases | [`E4/`](E4/) | A fazer |
