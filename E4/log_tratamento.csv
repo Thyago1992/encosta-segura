@@ -1,0 +1,22 @@
+campo,tratamento,linhas_2022,linhas_2023,linhas_2024,total
+várias,Colunas de 2022 realinhadas,90425,0,0,90425
+linha_identica,"Marcada, não removida",5735,5897,5931,17563
+linha_semelhante,"Marcada, não removida",42971,35632,33255,111858
+endereco,Coluna descartada,90425,83164,80173,253762
+regional,Grafia padronizada,0,12,287,299
+mes_txt,Grafia padronizada,13734,7016,3309,24059
+ocorrencia,Grafia padronizada,3999,2,292,4293
+solicitacao,Grafia padronizada,15977,826,99,16902
+tipo_acao,Grafia padronizada,1158,1217,218,2593
+grau_risco,Grafia padronizada,126,9,6,141
+grau_risco,Valor genérico ou sem definição tratado como vazio,7,4,0,11
+bairro,Grafia padronizada,10250,10531,8589,29370
+bairro,Valor genérico ou sem definição tratado como vazio,1544,2622,1489,5655
+bairro,Bairro marcado para confirmar,7,0,290,297
+localidade,Grafia padronizada,161,80,1228,1469
+localidade,'Sem Localidade' tratada como vazio,7513,9542,6789,23844
+data_registro,"Inválida ou de outro ano: esvaziada, mês da coluna Mês",38,0,7,45
+data_acao,A mais de um ano do arquivo: esvaziada,29,6,0,35
+data_acao,Já vazia ou inválida no arquivo,3,39,8,50
+data_acao,Anterior ao registro: marcada,140,586,125,851
+area,Zero sem medidas completas: esvaziada,78875,70876,70525,220276

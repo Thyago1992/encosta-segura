@@ -37,7 +37,7 @@ O portal lista três recursos para cada um desses anos, sem explicar a diferenç
 - **2022 sem acentos:** as letras acentuadas foram perdidas (`Imveis`, `Maro`).
 - **Datas fora do ano do arquivo:** 38 em 2022 e 6 em 2024, mais 1 data inválida em 2024.
 - **Linhas repetidas:** mantidas. O número da casa está mascarado, então podem ser casas vizinhas atendidas no mesmo dia.
-- **Endereços:** os CSVs não são versionados, porque trazem nomes de ruas.
+- **Endereços:** os CSVs originais não são versionados, porque trazem nomes de ruas. As bases tratadas, sem endereço, estão em [`dados/tratados/`](dados/tratados/).
 
 ## Entregas
 
@@ -46,6 +46,6 @@ O portal lista três recursos para cada um desses anos, sem explicar a diferenç
 | E1 | Compreensão do negócio | [`E1/`](E1/) | Primeira versão |
 | E2 | Exploração e qualidade dos dados | [`E2/`](E2/) | Primeira versão |
 | E3 | Integração e consultas | [`E3/`](E3/) | Primeira versão |
-| E4 | Preparação das bases | [`E4/`](E4/) | A fazer |
+| E4 | Preparação das bases | [`E4/`](E4/) | Primeira versão |
 | E5 | Análise exploratória (EDA) | [`E5/`](E5/) | A fazer |
 | E6 | Painel | [`E6/`](E6/) | A fazer |

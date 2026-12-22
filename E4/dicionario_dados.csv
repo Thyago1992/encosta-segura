@@ -1,0 +1,34 @@
+base,coluna,tipo,origem,descricao
+base_tratada,id_registro,inteiro,derivada,Número sequencial criado neste projeto. Não vem do arquivo original.
+base_tratada,ano,inteiro,derivada,Ano do arquivo de origem.
+base_tratada,mes,inteiro,derivada,"Mês da data do registro (1 a 12); mês escrito, se a data não serve."
+base_tratada,data_registro,data,original,Data do registro.
+base_tratada,data_acao,data,original,Data da ação.
+base_tratada,regional,texto,original,Região administrativa. Vazia em 2022.
+base_tratada,bairro,texto,original,"Bairro, com a grafia padronizada."
+base_tratada,localidade,texto,original,"Subdivisão do bairro, com a grafia padronizada."
+base_tratada,servico,texto,derivada,"Grupo do atendimento, criado neste projeto a partir da solicitação ou do tipo da ação."
+base_tratada,solicitacao,texto,original,Serviço solicitado.
+base_tratada,tipo_acao,texto,original,Ação realizada.
+base_tratada,ocorrencia,texto,original,Ocorrência. Vazia em mais de 93% das linhas.
+base_tratada,grau_risco,texto,interpretação,"R1 a R4, lido como do menor para o maior risco. O portal não traz a definição."
+base_tratada,alto_risco,0/1,derivada,"1 para R3 ou R4, 0 para R1 ou R2, vazio sem grau."
+base_tratada,lona,0/1,derivada,1 para colocação ou reposição de lonas.
+base_tratada,deslizamento,0/1,derivada,1 quando a ocorrência é deslizamento de barreiras.
+base_tratada,quantidade,número,interpretação,"Quantidade, usada sobretudo em lonas, roçagem e capinação."
+base_tratada,altura,número,interpretação,Medida. Unidade não informada.
+base_tratada,largura,número,interpretação,Medida. Unidade não informada; em parte de 2022 parece trazer a área.
+base_tratada,area,número,interpretação,Quantidade × altura × largura. A coluna original se chama Area_m.
+base_tratada,bairro_a_confirmar,0/1,derivada,1 quando o nome do bairro parece genérico ou variação de outro.
+base_tratada,acao_antes_do_registro,0/1,derivada,1 quando a ação é anterior ao registro.
+base_tratada,linha_identica,0/1,derivada,1 quando repete outra linha do mesmo ano em todos os campos.
+base_tratada,linha_semelhante,0/1,derivada,"1 quando repete outra linha, ignorados os símbolos do número da casa."
+base_analitica,"ano, mes, bairro",chave,derivada,Uma linha por combinação. '(sem bairro)' reúne os registros sem bairro.
+base_analitica,registros,inteiro,derivada,Total de registros.
+base_analitica,com_grau,inteiro,derivada,Registros com grau de risco.
+base_analitica,alto_risco,inteiro,derivada,Registros R3 ou R4.
+base_analitica,lonas,inteiro,derivada,Registros de colocação ou reposição de lonas.
+base_analitica,com_ocorrencia,inteiro,derivada,Registros com ocorrência.
+base_analitica,deslizamentos,inteiro,derivada,Registros de deslizamento de barreiras.
+base_analitica,r1 a r4,inteiro,derivada,Registros em cada grau.
+base_analitica,s_*,inteiro,derivada,"Registros em cada grupo de serviço. A soma é igual a registros. s_lonas tem 1 registro a mais que lonas (2024), vindo do tipo da ação."
