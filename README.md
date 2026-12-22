@@ -8,6 +8,14 @@ Análise dos registros de atendimento da Defesa Civil do Recife entre 2022 e 202
 
 Quais bairros e épocas concentram a demanda de risco, e as ações, como a colocação de lonas, acompanham essa demanda?
 
+## Principais resultados
+
+- **Época:** de março a maio há de 1,7 a 2,6 vezes mais registros por mês que no resto do ano.
+- **Lugar:** dez bairros reúnem 68,6% dos registros. Cohab, Nova Descoberta e Dois Unidos somam 39,3%.
+- **Lonas e risco:** os volumes andam juntos (correlação de 0,88). Cinco bairros têm menos lonas por vistoria de alto risco que a média nos três anos: Bomba do Hemetério, Alto Santa Terezinha, Água Fria, Linha do Tiro e Dois Unidos.
+
+São associações entre registros e não provam causa nem falta de atendimento. Detalhes no [relatório da E5](E5/E5_relatorio_analitico.md).
+
 ## Dados
 
 | Arquivo | Registros | Linhas repetidas | Grau de risco vazio | Ocorrência vazia |
@@ -47,5 +55,5 @@ O portal lista três recursos para cada um desses anos, sem explicar a diferenç
 | E2 | Exploração e qualidade dos dados | [`E2/`](E2/) | Primeira versão |
 | E3 | Integração e consultas | [`E3/`](E3/) | Primeira versão |
 | E4 | Preparação das bases | [`E4/`](E4/) | Primeira versão |
-| E5 | Análise exploratória (EDA) | [`E5/`](E5/) | A fazer |
+| E5 | Análise exploratória (EDA) | [`E5/`](E5/) | Primeira versão |
 | E6 | Painel | [`E6/`](E6/) | A fazer |

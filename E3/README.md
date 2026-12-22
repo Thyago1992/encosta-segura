@@ -30,6 +30,8 @@ O volume mistura risco com tamanho do bairro. Por isso a H3 também foi medida e
 
 ### Lonas por alto risco
 
+> **Corrigido na E5:** esta razão não deve ser usada para comparar bairros. Cerca de 78% dos registros R3 e R4 vêm de monitoramento, o que puxa a razão para baixo nos bairros mais monitorados. Use as lonas por vistoria de alto risco, no [relatório da E5](../E5/E5_relatorio_analitico.md).
+
 Registros de lonas ÷ registros R3 e R4. A média dos 28 bairros com 100 ou mais registros de alto risco é 0,47.
 
 | Abaixo da média | Razão | Acima da média | Razão |
