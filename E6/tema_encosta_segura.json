@@ -1,0 +1,44 @@
+{
+  "name": "Encosta Segura",
+  "dataColors": [
+    "#262626",
+    "#8C8C8C",
+    "#5F5F5F",
+    "#BDBDBD",
+    "#404040",
+    "#A6A6A6",
+    "#737373",
+    "#D9D9D9"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1E1E1E",
+  "tableAccent": "#404040",
+  "good": "#BDBDBD",
+  "neutral": "#8C8C8C",
+  "bad": "#262626",
+  "maximum": "#262626",
+  "center": "#8C8C8C",
+  "minimum": "#E5E5E5",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#1E1E1E"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#1E1E1E"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#4A4A4A"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26,
+      "color": "#000000"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+id_bairro,bairro,posicao,grupo,comparavel,nome_a_confirmar
+0,Sem bairro,999,Sem bairro,Não,Não
+1,Cohab,1,Dez maiores,Sim,Não
+2,Nova Descoberta,2,Dez maiores,Sim,Não
+3,Dois Unidos,3,Dez maiores,Sim,Não
+4,Várzea,4,Dez maiores,Sim,Não
+5,Vasco da Gama,5,Dez maiores,Sim,Não
+6,Água Fria,6,Dez maiores,Sim,Não
+7,Ibura,7,Dez maiores,Sim,Não
+8,Linha do Tiro,8,Dez maiores,Sim,Não
+9,Jordão,9,Dez maiores,Sim,Não
+10,Alto José Bonifácio,10,Dez maiores,Sim,Não
+11,Guabiraba,11,Demais bairros,Sim,Não
+12,Macaxeira,12,Demais bairros,Sim,Não
+13,Passarinho,13,Demais bairros,Sim,Não
+14,Barro,14,Demais bairros,Sim,Não
+15,Brejo da Guabiraba,15,Demais bairros,Sim,Não
+16,Bomba do Hemetério,16,Demais bairros,Sim,Não
+17,Dois Irmãos,17,Demais bairros,Sim,Não
+18,Coqueiral,18,Demais bairros,Sim,Não
+19,São José,19,Demais bairros,Não,Não
+20,Córrego do Jenipapo,20,Demais bairros,Sim,Não
+21,Morro da Conceição,21,Demais bairros,Não,Não
+22,Alto Santa Terezinha,22,Demais bairros,Sim,Não
+23,Santo Antônio,23,Demais bairros,Não,Não
+24,Boa Vista,24,Demais bairros,Não,Não
+25,Jardim São Paulo,25,Demais bairros,Não,Não
+26,Beberibe,26,Demais bairros,Sim,Não
+27,Imbiribeira,27,Demais bairros,Não,Não
+28,Casa Amarela,28,Demais bairros,Não,Não
+29,Areias,29,Demais bairros,Não,Não
+30,Fundão,30,Demais bairros,Não,Não
+31,Iputinga,31,Demais bairros,Não,Não
+32,Boa Viagem,32,Demais bairros,Não,Não
+33,Arruda,33,Demais bairros,Não,Não
+34,Caxangá,34,Demais bairros,Não,Não
+35,Ilha Joana Bezerra,35,Demais bairros,Não,Não
+36,Pina,36,Demais bairros,Não,Não
+37,Cordeiro,37,Demais bairros,Não,Não
+38,Brejo de Beberibe,38,Demais bairros,Não,Não
+39,Santo Amaro,39,Demais bairros,Não,Não
+40,Campo Grande,40,Demais bairros,Não,Não
+41,Totó,41,Demais bairros,Não,Não
+42,Tejipió,42,Demais bairros,Não,Não
+43,Madalena,43,Demais bairros,Não,Não
+44,Estância,44,Demais bairros,Não,Não
+45,Torre,45,Demais bairros,Não,Não
+46,Bairro não cadastrado,46,Demais bairros,Não,Sim
+47,Afogados,47,Demais bairros,Não,Não
+48,Torrões,48,Demais bairros,Não,Não
+49,Brasília Teimosa,49,Demais bairros,Não,Não
+50,Espinheiro,50,Demais bairros,Não,Não
+51,Apipucos,51,Demais bairros,Não,Não
+52,Jiquiá,52,Demais bairros,Não,Não
+53,Poço da Panela,53,Demais bairros,Não,Não
+54,Ipsep,54,Demais bairros,Não,Não
+55,Cajueiro,55,Demais bairros,Não,Não
+56,Mangabeira,56,Demais bairros,Não,Não
+57,Encruzilhada,57,Demais bairros,Não,Não
+58,Campina do Barreto,58,Demais bairros,Não,Não
+59,San Martin,59,Demais bairros,Não,Não
+60,Tamarineira,60,Demais bairros,Não,Não
+61,Bongi,61,Demais bairros,Não,Não
+62,Coelhos,62,Demais bairros,Não,Não
+63,Sancho,63,Demais bairros,Não,Não
+64,Graças,64,Demais bairros,Não,Não
+65,Engenho do Meio,65,Demais bairros,Não,Não
+66,Casa Forte,66,Demais bairros,Não,Não
+67,Alto José do Pinho,67,Demais bairros,Não,Não
+68,Mangueira,68,Demais bairros,Não,Não
+69,Ibura de Baixo,69,Demais bairros,Não,Não
+70,Prado,70,Demais bairros,Não,Não
+71,Rosarinho,71,Demais bairros,Não,Não
+72,Curado,72,Demais bairros,Não,Não
+73,Mustardinha,73,Demais bairros,Não,Não
+74,Derby,74,Demais bairros,Não,Não
+75,Monteiro,75,Demais bairros,Não,Não
+76,Sítio dos Pintos,76,Demais bairros,Não,Não
+77,Ilha do Leite,77,Demais bairros,Não,Não
+78,Porto da Madeira,78,Demais bairros,Não,Não
+79,Alto da Bela Vista,79,Demais bairros,Não,Não
+80,Soledade,80,Demais bairros,Não,Não
+81,Zumbi do Pacheco,81,Demais bairros,Não,Não
+82,Cabanga,82,Demais bairros,Não,Não
+83,Ilha do Retiro,83,Demais bairros,Não,Não
+84,Alto do Eucalipto,84,Demais bairros,Não,Não
+85,Aflitos,85,Demais bairros,Não,Não
+86,Peixinhos,86,Demais bairros,Não,Não
+87,Bairro do Recife,87,Demais bairros,Não,Não
+88,Torreão,88,Demais bairros,Não,Não
+89,Alto do Mandu,89,Demais bairros,Não,Não
+90,Caçote,90,Demais bairros,Não,Não
+91,Santana,91,Demais bairros,Não,Não
+92,Jd. São Paulo,92,Demais bairros,Não,Sim
+93,Cidade Universitária,93,Demais bairros,Não,Não
+94,Ponto de Parada,94,Demais bairros,Não,Não
+95,Parnamirim,95,Demais bairros,Não,Não
+96,Paissandu,96,Demais bairros,Não,Não
+97,Coque,97,Demais bairros,Não,Não
+98,Hipódromo,98,Demais bairros,Não,Não
+99,Iraque,99,Demais bairros,Não,Não
+100,Casa Amareal,100,Demais bairros,Não,Sim
+101,Jaqueira,101,Demais bairros,Não,Não
+102,Lagoa Encantada,102,Demais bairros,Não,Não
+103,Córrego da Fortuna,103,Demais bairros,Não,Não
+104,Córrego do Joaquim,104,Demais bairros,Não,Não
+105,Alto do Maracanã,105,Demais bairros,Não,Não
+106,Córrego do Marreco,106,Demais bairros,Não,Não
+107,Ur 05,107,Demais bairros,Não,Não
+108,Cidade Operária,108,Demais bairros,Não,Não
+109,Detran,109,Demais bairros,Não,Não
+110,Zumbi,110,Demais bairros,Não,Não
+111,Alto Santa Izabel,111,Demais bairros,Não,Não
+112,Brejo Beberibe,112,Demais bairros,Não,Sim
+113,Brejo Guabiraba,113,Demais bairros,Não,Sim
+114,Chão de Estrelas,114,Demais bairros,Não,Não
+115,Ibura Baixo,115,Demais bairros,Não,Sim
+116,Três Carneiros,116,Demais bairros,Não,Não
+117,Ur 02,117,Demais bairros,Não,Não
+118,Vila das Crianças,118,Demais bairros,Não,Não
+119,Córrego da Bica,119,Demais bairros,Não,Não
+120,Córrego da Padaria,120,Demais bairros,Não,Não
+121,Córrego do Carroceiro,121,Demais bairros,Não,Não
+122,Córrego do Fernandinho,122,Demais bairros,Não,Não
+123,Sem bairro (origem),123,Demais bairros,Não,Sim
+124,Sítio São Brás,124,Demais bairros,Não,Não
+125,Três Morros,125,Demais bairros,Não,Não
+126,Vila do Sesi,126,Demais bairros,Não,Não

@@ -1,0 +1,158 @@
+createOrReplace
+
+	table _Medidas
+
+		measure Registros = SUM ( fato_atendimentos[registros] )
+			formatString: #,0
+			displayFolder: 1. Volume
+
+		measure 'Registros ano anterior' = VAR a = SELECTEDVALUE ( dim_tempo[ano] ) RETURN IF ( NOT ISBLANK ( a ), CALCULATE ( [Registros], dim_tempo[ano] = a - 1 ) )
+			formatString: #,0
+			displayFolder: 1. Volume
+
+		measure 'Variação sobre o ano anterior %' = DIVIDE ( [Registros] - [Registros ano anterior], [Registros ano anterior] )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 1. Volume
+
+		measure 'Registros 2022' = CALCULATE ( [Registros], dim_tempo[ano] = 2022 )
+			formatString: #,0
+			displayFolder: 1. Volume
+
+		measure 'Registros 2024' = CALCULATE ( [Registros], dim_tempo[ano] = 2024 )
+			formatString: #,0
+			displayFolder: 1. Volume
+
+		measure 'Diferença 2024 - 2022' = [Registros 2024] - [Registros 2022]
+			formatString: +#,0;-#,0;0
+			displayFolder: 1. Volume
+
+		measure 'Variação 2024 / 2022 %' = DIVIDE ( [Diferença 2024 - 2022], [Registros 2022] )
+			formatString: +0.0%;-0.0%;0.0%
+			displayFolder: 1. Volume
+
+		measure 'Média mensal março a maio' = DIVIDE ( CALCULATE ( [Registros], dim_tempo[periodo] = "Março a maio" ), CALCULATE ( COUNTROWS ( dim_tempo ), dim_tempo[periodo] = "Março a maio" ) )
+			formatString: #,0
+			displayFolder: 2. Época
+
+		measure 'Média mensal outros meses' = DIVIDE ( CALCULATE ( [Registros], dim_tempo[periodo] = "Outros meses" ), CALCULATE ( COUNTROWS ( dim_tempo ), dim_tempo[periodo] = "Outros meses" ) )
+			formatString: #,0
+			displayFolder: 2. Época
+
+		measure 'Razão março a maio' = DIVIDE ( [Média mensal março a maio], [Média mensal outros meses] )
+			formatString: 0.00
+			displayFolder: 2. Época
+
+		measure 'Participação do bairro %' = DIVIDE ( [Registros], CALCULATE ( [Registros], REMOVEFILTERS ( dim_bairro ) ) )
+			formatString: 0.0%
+			displayFolder: 3. Bairros
+
+		measure 'Participação acumulada %' = VAR p = MAX ( dim_bairro[posicao] ) RETURN IF ( p < 999, DIVIDE ( CALCULATE ( [Registros], REMOVEFILTERS ( dim_bairro ), dim_bairro[posicao] <= p ), CALCULATE ( [Registros], REMOVEFILTERS ( dim_bairro ) ) ) )
+			formatString: 0.0%
+			displayFolder: 3. Bairros
+
+		measure 'Participação dos dez maiores %' = DIVIDE ( CALCULATE ( [Registros], REMOVEFILTERS ( dim_bairro ), dim_bairro[grupo] = "Dez maiores" ), CALCULATE ( [Registros], REMOVEFILTERS ( dim_bairro ) ) )
+			formatString: 0.0%
+			displayFolder: 3. Bairros
+
+		measure 'Registros com grau' = CALCULATE ( [Registros], KEEPFILTERS ( dim_grau[id_grau] > 0 ) )
+			formatString: #,0
+			displayFolder: 4. Risco
+
+		measure 'Preenchimento do grau %' = DIVIDE ( [Registros com grau], [Registros] )
+			formatString: 0.0%
+			displayFolder: 4. Risco
+
+		measure 'Alto risco' = CALCULATE ( [Registros], KEEPFILTERS ( dim_grau[alto_risco] = 1 ) )
+			formatString: #,0
+			displayFolder: 4. Risco
+
+		measure 'Alto risco %' = DIVIDE ( [Alto risco], [Registros com grau] )
+			formatString: 0.0%
+			displayFolder: 4. Risco
+
+		measure 'Alto risco vindo de monitoramento %' = DIVIDE ( CALCULATE ( [Alto risco], KEEPFILTERS ( dim_servico[servico] = "Monitoramento" ) ), [Alto risco] )
+			formatString: 0.0%
+			displayFolder: 4. Risco
+
+		measure 'Monitoramento %' = DIVIDE ( CALCULATE ( [Registros], KEEPFILTERS ( dim_servico[servico] = "Monitoramento" ) ), [Registros] )
+			formatString: 0.0%
+			displayFolder: 4. Risco
+
+		measure Lonas = SUM ( fato_atendimentos[lonas] )
+			formatString: #,0
+			displayFolder: 5. Lonas
+
+		measure 'Lonas %' = DIVIDE ( [Lonas], [Registros] )
+			formatString: 0.0%
+			displayFolder: 5. Lonas
+
+		measure 'Vistorias de alto risco' = CALCULATE ( [Registros], REMOVEFILTERS ( dim_servico ), REMOVEFILTERS ( dim_grau ), dim_servico[servico] = "Vistoria", dim_grau[alto_risco] = 1 )
+			formatString: #,0
+			displayFolder: 5. Lonas
+
+		measure 'Lonas por vistoria de alto risco' = DIVIDE ( CALCULATE ( [Lonas], REMOVEFILTERS ( dim_servico ), REMOVEFILTERS ( dim_grau ) ), [Vistorias de alto risco] )
+			formatString: 0.00
+			displayFolder: 5. Lonas
+
+		measure 'Média dos bairros comparáveis' = CALCULATE ( [Lonas por vistoria de alto risco], REMOVEFILTERS ( dim_bairro ), dim_bairro[comparavel] = "Sim" )
+			formatString: 0.00
+			displayFolder: 5. Lonas
+
+		measure 'Situação das lonas' = IF ( ISBLANK ( [Lonas por vistoria de alto risco] ), BLANK (), IF ( [Lonas por vistoria de alto risco] < [Média dos bairros comparáveis], "Abaixo da média", "Na média ou acima" ) )
+			displayFolder: 5. Lonas
+
+		measure 'Anos abaixo da média' = SUMX ( VALUES ( dim_tempo[ano] ), IF ( NOT ISBLANK ( [Lonas por vistoria de alto risco] ) && [Lonas por vistoria de alto risco] < [Média dos bairros comparáveis], 1, 0 ) )
+			formatString: 0
+			displayFolder: 5. Lonas
+
+		measure 'Registros com ocorrência' = SUM ( fato_atendimentos[com_ocorrencia] )
+			formatString: #,0
+			displayFolder: 6. Ocorrências
+
+		measure 'Preenchimento da ocorrência %' = DIVIDE ( [Registros com ocorrência], [Registros] )
+			formatString: 0.0%
+			displayFolder: 6. Ocorrências
+
+		measure Deslizamentos = SUM ( fato_atendimentos[deslizamentos] )
+			formatString: #,0
+			displayFolder: 6. Ocorrências
+
+		measure 'Participação do serviço %' = DIVIDE ( [Registros], CALCULATE ( [Registros], REMOVEFILTERS ( dim_servico ) ) )
+			formatString: 0.0%
+			displayFolder: 7. Serviços
+
+		measure 'Cor das lonas' = IF ( [Lonas por vistoria de alto risco] < [Média dos bairros comparáveis], "#262626", "#BDBDBD" )
+			displayFolder: 8. Apoio
+
+		measure 'Cor da diferença' = IF ( [Diferença 2024 - 2022] < 0, "#262626", "#A6A6A6" )
+			displayFolder: 8. Apoio
+
+		measure 'Aviso do grau' = "Grau de risco preenchido em " & FORMAT ( [Preenchimento do grau %], "0.0%" ) & " dos registros"
+			displayFolder: 8. Apoio
+
+		column Value
+			isHidden
+			formatString: 0
+			summarizeBy: none
+			isNameInferred
+			sourceColumn: [Value]
+
+		partition _Medidas = calculated
+			mode: import
+			source = ROW ( "Value", BLANK () )
+
+	relationship rel_dim_tempo_fato_atendimentos
+		fromColumn: fato_atendimentos.id_mes
+		toColumn: dim_tempo.id_mes
+
+	relationship rel_dim_bairro_fato_atendimentos
+		fromColumn: fato_atendimentos.id_bairro
+		toColumn: dim_bairro.id_bairro
+
+	relationship rel_dim_servico_fato_atendimentos
+		fromColumn: fato_atendimentos.id_servico
+		toColumn: dim_servico.id_servico
+
+	relationship rel_dim_grau_fato_atendimentos
+		fromColumn: fato_atendimentos.id_grau
+		toColumn: dim_grau.id_grau

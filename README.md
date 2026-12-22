@@ -56,4 +56,4 @@ O portal lista três recursos para cada um desses anos, sem explicar a diferenç
 | E3 | Integração e consultas | [`E3/`](E3/) | Primeira versão |
 | E4 | Preparação das bases | [`E4/`](E4/) | Primeira versão |
 | E5 | Análise exploratória (EDA) | [`E5/`](E5/) | Primeira versão |
-| E6 | Painel | [`E6/`](E6/) | A fazer |
+| E6 | Painel | [`E6/`](E6/) | Kit pronto, `.pbix` em montagem |

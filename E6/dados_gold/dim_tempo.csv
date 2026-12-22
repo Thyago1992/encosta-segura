@@ -1,0 +1,37 @@
+id_mes,data,ano,mes_num,mes_abrev,mes_nome,mes_rotulo,trimestre,periodo
+202201,2022-01-01,2022,1,jan,Janeiro,jan/22,1,Outros meses
+202202,2022-02-01,2022,2,fev,Fevereiro,fev/22,1,Outros meses
+202203,2022-03-01,2022,3,mar,Março,mar/22,1,Março a maio
+202204,2022-04-01,2022,4,abr,Abril,abr/22,2,Março a maio
+202205,2022-05-01,2022,5,mai,Maio,mai/22,2,Março a maio
+202206,2022-06-01,2022,6,jun,Junho,jun/22,2,Outros meses
+202207,2022-07-01,2022,7,jul,Julho,jul/22,3,Outros meses
+202208,2022-08-01,2022,8,ago,Agosto,ago/22,3,Outros meses
+202209,2022-09-01,2022,9,set,Setembro,set/22,3,Outros meses
+202210,2022-10-01,2022,10,out,Outubro,out/22,4,Outros meses
+202211,2022-11-01,2022,11,nov,Novembro,nov/22,4,Outros meses
+202212,2022-12-01,2022,12,dez,Dezembro,dez/22,4,Outros meses
+202301,2023-01-01,2023,1,jan,Janeiro,jan/23,1,Outros meses
+202302,2023-02-01,2023,2,fev,Fevereiro,fev/23,1,Outros meses
+202303,2023-03-01,2023,3,mar,Março,mar/23,1,Março a maio
+202304,2023-04-01,2023,4,abr,Abril,abr/23,2,Março a maio
+202305,2023-05-01,2023,5,mai,Maio,mai/23,2,Março a maio
+202306,2023-06-01,2023,6,jun,Junho,jun/23,2,Outros meses
+202307,2023-07-01,2023,7,jul,Julho,jul/23,3,Outros meses
+202308,2023-08-01,2023,8,ago,Agosto,ago/23,3,Outros meses
+202309,2023-09-01,2023,9,set,Setembro,set/23,3,Outros meses
+202310,2023-10-01,2023,10,out,Outubro,out/23,4,Outros meses
+202311,2023-11-01,2023,11,nov,Novembro,nov/23,4,Outros meses
+202312,2023-12-01,2023,12,dez,Dezembro,dez/23,4,Outros meses
+202401,2024-01-01,2024,1,jan,Janeiro,jan/24,1,Outros meses
+202402,2024-02-01,2024,2,fev,Fevereiro,fev/24,1,Outros meses
+202403,2024-03-01,2024,3,mar,Março,mar/24,1,Março a maio
+202404,2024-04-01,2024,4,abr,Abril,abr/24,2,Março a maio
+202405,2024-05-01,2024,5,mai,Maio,mai/24,2,Março a maio
+202406,2024-06-01,2024,6,jun,Junho,jun/24,2,Outros meses
+202407,2024-07-01,2024,7,jul,Julho,jul/24,3,Outros meses
+202408,2024-08-01,2024,8,ago,Agosto,ago/24,3,Outros meses
+202409,2024-09-01,2024,9,set,Setembro,set/24,3,Outros meses
+202410,2024-10-01,2024,10,out,Outubro,out/24,4,Outros meses
+202411,2024-11-01,2024,11,nov,Novembro,nov/24,4,Outros meses
+202412,2024-12-01,2024,12,dez,Dezembro,dez/24,4,Outros meses

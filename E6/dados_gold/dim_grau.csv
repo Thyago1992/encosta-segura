@@ -1,0 +1,6 @@
+id_grau,grau,alto_risco,classe
+0,Sem grau,0,Sem grau
+1,R1,0,R1 e R2
+2,R2,0,R1 e R2
+3,R3,1,Alto risco (R3 e R4)
+4,R4,1,Alto risco (R3 e R4)
