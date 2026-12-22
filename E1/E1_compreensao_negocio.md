@@ -67,7 +67,7 @@ Contagens antes da limpeza, que ainda podem mudar:
 ## 7. Restrições
 
 - A coluna `Regional` não tem valor em 2022. Deduzi-la pelo bairro não é seguro: 45 dos 113 bairros de 2023 e 2024 aparecem em mais de uma regional.
-- O grau de risco está vazio em mais da metade dos registros.
+- O grau de risco está vazio em mais da metade dos registros. Nos de lonas, falta em 99,9%: a comparação entre lonas e risco só vale por bairro.
 - A página do portal não traz dicionário de dados. O significado dos campos é interpretado pelo conteúdo.
 - A base não traz chuva nem população. Sem elas, não dá para calcular taxas por habitante nem relacionar o volume à chuva medida.
 - O repositório é público: os resultados saem agregados ou sem endereço.
