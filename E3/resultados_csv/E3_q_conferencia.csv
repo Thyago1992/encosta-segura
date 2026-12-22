@@ -1,0 +1,16 @@
+ano,medida,valor_e2,valor_e3,situacao
+2022,alto_risco,25504,25504,ok
+2023,alto_risco,26193,26193,ok
+2024,alto_risco,17803,17803,ok
+2022,com_grau,43407,43407,ok
+2023,com_grau,40860,40860,ok
+2024,com_grau,31361,31361,ok
+2022,deslizamentos,1348,1348,ok
+2023,deslizamentos,159,159,ok
+2024,deslizamentos,44,44,ok
+2022,lonas,10807,10807,ok
+2023,lonas,11688,11688,ok
+2024,lonas,8940,8940,ok
+2022,registros,90425,90425,ok
+2023,registros,83164,83164,ok
+2024,registros,80173,80173,ok

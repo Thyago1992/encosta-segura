@@ -45,7 +45,7 @@ O portal lista três recursos para cada um desses anos, sem explicar a diferenç
 |---|---|---|---|
 | E1 | Compreensão do negócio | [`E1/`](E1/) | Primeira versão |
 | E2 | Exploração e qualidade dos dados | [`E2/`](E2/) | Primeira versão |
-| E3 | Integração e consultas | [`E3/`](E3/) | A fazer |
+| E3 | Integração e consultas | [`E3/`](E3/) | Primeira versão |
 | E4 | Preparação das bases | [`E4/`](E4/) | A fazer |
 | E5 | Análise exploratória (EDA) | [`E5/`](E5/) | A fazer |
 | E6 | Painel | [`E6/`](E6/) | A fazer |
