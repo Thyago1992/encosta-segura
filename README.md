@@ -225,14 +225,20 @@ jupyter nbconvert --to notebook --execute --inplace E5/E5_eda.ipynb
 
 ### 7. Gere a camada Gold e abra o painel da E6
 
-Na raiz do repositório:
+Na raiz do repositório, com o programa `duckdb` instalado:
 
 ```bash
 duckdb < E6/E6_gold.sql
 ```
 
+Sem o programa, só com o `pip install duckdb` do passo 4, dá para gerar as tabelas pelo Python:
+
+```bash
+python -c "import duckdb; duckdb.sql(open('E6/E6_gold.sql', encoding='utf-8').read())"
+```
+
 - 📁 As 5 tabelas saem em `E6/dados_gold/`
-- ✅ As 12 conferências precisam aparecer como `ok`
+- ✅ Com o programa `duckdb`, as 12 conferências precisam aparecer como `ok`. Pelo Python as tabelas são geradas, mas as conferências não aparecem
 - 📊 Para montar o painel, siga as seções 3 a 5 do [README da E6](E6/README.md)
 
 ### 💡 Abrindo os CSVs no Excel
