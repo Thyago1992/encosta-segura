@@ -106,12 +106,12 @@ encosta-segura/
 │   └── resultados_csv/
 ├── E4/                           # Preparação das bases
 │   ├── E4_preparacao.ipynb
-│   ├── dicionario_dados.csv
+│   ├── dicionario_dados.csv · .md
 │   └── log_tratamento.csv
 ├── E5/                           # Análise exploratória (EDA)
 │   ├── E5_eda.ipynb
 │   ├── E5_relatorio_analitico.md · .docx
-│   └── resultados/               # Tabelas e figs/ (8 gráficos)
+│   └── resultados/               # Tabelas em CSV e figs/ (8 gráficos)
 └── E6/                           # Painel Power BI
     ├── E6_gold.sql               # Camada Gold: 4 dimensões e 1 fato
     ├── dados_gold/               # As 5 tabelas Gold em CSV
@@ -210,8 +210,9 @@ jupyter nbconvert --to notebook --execute --inplace E4/E4_preparacao.ipynb
 ```
 
 - 📁 As bases tratadas vão para `dados/tratados/`
-- 📁 O dicionário e o log de tratamento ficam em `E4/`
+- 📁 O dicionário (CSV e Markdown) e o log de tratamento ficam em `E4/`
 - ✅ O notebook confere os totais com a E3
+- ✅ O SHA-256 dos CSVs brutos é conferido no início e no fim: os originais não são alterados
 
 ### 6. Rode a EDA da E5
 
@@ -221,7 +222,7 @@ jupyter nbconvert --to notebook --execute --inplace E5/E5_eda.ipynb
 ```
 
 - 📓 Lê só `dados/tratados/`
-- 📁 Grava tabelas e gráficos em `E5/resultados/`
+- 📁 Grava tabelas em CSV e gráficos em `E5/resultados/`
 
 ### 7. Gere a camada Gold e abra o painel da E6
 
@@ -244,6 +245,28 @@ python -c "import duckdb; duckdb.sql(open('E6/E6_gold.sql', encoding='utf-8').re
 ### 💡 Abrindo os CSVs no Excel
 
 Use **Dados > Obter Dados > De Texto/CSV** para manter os acentos (UTF-8). As bases tratadas usam vírgula como separador e ponto como decimal.
+
+## 🔍 Resultados da E3
+
+O SQL junta os três anos em uma tabela e grava 13 resultados agregados, sem endereço, em [`E3/resultados_csv/`](E3/resultados_csv/).
+
+| CSV | Pergunta que responde |
+|---|---|
+| `E3_vw_mes_bairro` | **Visão principal:** uma linha por ano, mês e bairro, com registros, grau, alto risco, lonas e deslizamentos |
+| `E3_q_ano` | Totais por ano: registros, com grau, alto risco e lonas |
+| `E3_q_mes` | Registros por mês em cada ano |
+| `E3_q_sazonalidade` | Março a maio contra os outros meses, por ano (H1) |
+| `E3_q_bairro` | Ranking de bairros, com participação e percentual acumulado (H2) |
+| `E3_q_regional` | Registros, alto risco e lonas por regional, só em 2023 e 2024 |
+| `E3_q_correlacao_lonas_risco` | Correlação entre alto risco e lonas por bairro, em volume e em proporção (H3) |
+| `E3_q_lonas_risco_bairro` | Primeira medida de lonas por alto risco, nos 28 bairros (corrigida na E5) |
+| `E3_q_lonas_mes` | Lonas por mês e a fatia que representam dos registros |
+| `E3_q_deslizamentos` | Deslizamentos por ano e preenchimento da ocorrência (H4) |
+| `E3_q_grau_solicitacao` | Percentual sem grau de risco por tipo de solicitação (H5) |
+| `E3_q_tipo_ano` | Registros por tipo de ação e ano, com a diferença de 2024 para 2022 |
+| `E3_q_conferencia` | Números de controle que a E2 e a E3 precisam repetir |
+
+> A lista de respostas às hipóteses está no [README da E3](E3/README.md).
 
 ## 🔎 Resultados da E5
 
@@ -268,6 +291,8 @@ Use **Dados > Obter Dados > De Texto/CSV** para manter os acentos (UTF-8). As ba
 | H3 | 🟡 Em parte | Sustentada em volume (0,88), incerta em proporção (0,35) |
 | H4 | 🟡 Inconclusiva | 2022 teve um evento concentrado, e o campo de ocorrência ficou menos preenchido (6,1% para 2,9%) |
 | H5 | ✅ Sustentada | A falta do grau vai de 21,4% em monitoramento a 99,9% em lonas |
+
+As hipóteses e as tabelas de apoio também estão em CSV, em [`E5/resultados/`](E5/resultados/).
 
 > ⚠️ **Limites:** o grau de risco falta em 54,4% dos registros. O número da casa é mascarado, então não dá para separar imóveis. A base não traz chuva, população nem obras de contenção. Tudo é **associação, não causa**.
 
@@ -313,6 +338,7 @@ O log de cada correção está em [`E4/log_tratamento.csv`](E4/log_tratamento.cs
 - ✅ Área igual a zero, quando faltam medidas, virou vazia
 - ✅ Atendimentos agrupados em 11 serviços
 - ✅ 24 problemas de qualidade catalogados na E2
+- ✅ SHA-256 dos CSVs brutos conferido no início e no fim da E4
 
 ## 🛡 Segurança e Privacidade
 
@@ -326,8 +352,9 @@ O log de cada correção está em [`E4/log_tratamento.csv`](E4/log_tratamento.cs
 - [ ] E6: montar o `.pbix` no Power BI Desktop
 - [ ] E6: executar as 33 medidas no Power BI e conferir com a seção 7 do README da E6
 - [ ] E6: relatório do painel em PDF, explicando cada página
-- [ ] E4: dicionário de dados em Markdown, além do CSV
-- [ ] E5: salvar as hipóteses e os resultados bivariados em CSV
+- [x] E4: dicionário de dados em Markdown, além do CSV
+- [x] E4: conferência do SHA-256 dos CSVs brutos
+- [x] E5: salvar as hipóteses, os bairros e os dias de pico em CSV
 - [ ] Cruzar os registros com chuva (APAC ou INMET) e com a população por bairro, para calcular taxas
 
 ### ❓ Perguntas abertas ao portal
@@ -359,6 +386,7 @@ O log de cada correção está em [`E4/log_tratamento.csv`](E4/log_tratamento.cs
 - 📄 [E2 · README da exploração](E2/README.md)
 - 📄 [E3 · README do SQL](E3/README.md)
 - 📄 [E4 · README da preparação](E4/README.md)
+- 📄 [E4 · Dicionário de dados](E4/dicionario_dados.md)
 - 📄 [E5 · README da análise exploratória](E5/README.md)
 - 📓 [E5 · Notebook da EDA](E5/E5_eda.ipynb)
 - 📄 [E5 · Relatório analítico](E5/E5_relatorio_analitico.md) (também em [Word](E5/E5_relatorio_analitico.docx))
