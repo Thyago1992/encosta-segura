@@ -4,10 +4,12 @@
 
 - [`E4_preparacao.ipynb`](E4_preparacao.ipynb): lê os três CSVs, aplica os tratamentos e confere os totais com a E3.
 - [`log_tratamento.csv`](log_tratamento.csv): cada correção, com as linhas afetadas por ano.
-- [`dicionario_dados.csv`](dicionario_dados.csv): colunas das duas bases, com a origem de cada uma.
+- [`dicionario_dados.csv`](dicionario_dados.csv) e [`dicionario_dados.md`](dicionario_dados.md): colunas das duas bases, com a origem de cada uma. O Markdown é gerado pelo notebook.
 - [`dados/tratados/`](../dados/tratados/): as bases geradas.
 
 Para refazer, coloque os três CSVs em `dados/brutos` e execute o notebook (requer pandas).
+
+O notebook calcula o SHA-256 dos três CSVs no início e confere de novo no fim: os brutos não são alterados. Os valores aparecem na última célula.
 
 ## Decisões
 
